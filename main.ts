@@ -8,5 +8,6 @@
 
 import { runBot } from './vendor/makefun-bot.ts';
 import { createStrategy, DEFAULT_PARAMS } from './strategy.ts';
+import { withTelemetry } from './telemetry.ts';
 
-await runBot(createStrategy(DEFAULT_PARAMS));
+await runBot(withTelemetry(createStrategy(DEFAULT_PARAMS)));
